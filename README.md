@@ -1,4 +1,15 @@
 ## NGINX для проектов на сервере
+### sub
+    abc8888.ru
+    api.abc8888.ru
+    test.abc8888.ru
+    api.test.abc8888.ru
+    kan.abc8888.ru  planka
+    mmx1.abc8888.ru mattermost
+    tat.abc8888.ru  code_server
+    
+
+
 
 ### РУЧНОЙ ПЕРЕВЫПУСК СЕРТИФИКАТА (ЕСЛИ НЕ СРАБОТАЛА АВТОМАТИКА)
 source .env && docker run --rm \
